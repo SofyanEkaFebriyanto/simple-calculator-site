@@ -60,3 +60,10 @@ h1 {
     text-align: center;
     color: #333;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    #calculator * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
